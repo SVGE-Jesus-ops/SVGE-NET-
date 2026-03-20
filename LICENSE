@@ -1,21 +1,137 @@
-MIT License
+SVGE PROPRIETARY LICENSE AGREEMENT v1.0
 
-Copyright (c) 2026 SVGE-Jesus-ops
+Copyright (c) 2026
+Jesus Sergio Victor Galvan Enriquez
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Title:
+"Stochastic Vector Gradient Evolution: 4D to 3D Vortex Projections and Dynamic Visualization"
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+---
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+1. DEFINITIONS
+
+"SVGE" refers to the Stochastic Vector Gradient Evolution framework, including but not limited to:
+
+- Mathematical formulations
+- Algorithms and kernel implementations
+- Source code and executable code
+- Visualizations and rendering pipelines
+- Documentation, diagrams, and derived works
+
+"Author" refers to Jesus Sergio Victor Galvan Enriquez.
+
+"User" refers to any individual or entity accessing, viewing, or using this work.
+
+---
+
+2. GRANT OF LICENSE
+
+Permission is hereby granted to the User to:
+
+- View and study the SVGE source code and associated materials
+- Use the SVGE system for academic, educational, and non-commercial research purposes
+- Reproduce limited excerpts for scholarly discussion with proper attribution
+
+This license is non-exclusive, non-transferable, and revocable.
+
+---
+
+3. RESTRICTIONS
+
+The User MAY NOT, without explicit prior written permission from the Author:
+
+- Use SVGE for commercial purposes
+- Sell, sublicense, or distribute the software or derivatives
+- Integrate SVGE into proprietary or production systems
+- Modify and redistribute modified versions of SVGE
+- Use SVGE in any AI model, system, or architecture for profit
+- Remove or alter attribution, watermark, or authorship references
+
+Any unauthorized use constitutes a violation of this license and applicable intellectual property laws.
+
+---
+
+4. INTELLECTUAL PROPERTY RIGHTS
+
+All rights, title, and interest in SVGE remain exclusively with the Author.
+
+This includes:
+
+- All underlying mathematical constructs
+- Kernel architectures and computational paradigms
+- 4D-to-3D projection methodologies
+- Adaptive gain and stochastic evolution mechanisms
+
+No ownership rights are transferred under this license.
+
+---
+
+5. PATENT RIGHTS
+
+The Author reserves all patent rights related to SVGE.
+
+No license, express or implied, is granted to any patents or patent applications associated with this work.
+
+Any implementation of SVGE in commercial systems may require a separate patent license agreement.
+
+---
+
+6. ATTRIBUTION REQUIREMENT
+
+Any permitted use must include the following citation:
+
+Jesus Sergio Victor Galvan Enriquez,
+"Stochastic Vector Gradient Evolution: 4D to 3D Vortex Projections and Dynamic Visualization", 2026.
+
+Additionally, all visual outputs, simulations, and derived representations must retain the watermark:
+
+"SVGE • Jesus Sergio Victor Galvan Enriquez"
+
+---
+
+7. TERMINATION
+
+This license is automatically terminated if the User fails to comply with any terms.
+
+Upon termination, the User must immediately cease all use and destroy all copies of SVGE materials.
+
+---
+
+8. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO:
+
+- MERCHANTABILITY
+- FITNESS FOR A PARTICULAR PURPOSE
+- NON-INFRINGEMENT
+
+The Author shall not be liable for any damages arising from the use of SVGE.
+
+---
+
+9. LIMITATION OF LIABILITY
+
+In no event shall the Author be liable for any claims, damages, or other liability arising from:
+
+- Use or misuse of the software
+- Integration into external systems
+- Computational or scientific inaccuracies
+
+---
+
+10. GOVERNING LAW
+
+This Agreement shall be governed by and interpreted in accordance with the laws of the United States.
+
+---
+
+11. CONTACT
+
+For licensing inquiries, commercial use, or permissions:
+
+Contact: Jesus Sergio Victor Galvan Enriquez
+All rights reserved.
+
+---
+
+END OF LICENSE
